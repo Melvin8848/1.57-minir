@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalkylator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kalkylator">
+    <div id="historik"></div>
+    <div id="skarm" aria-live="polite">0</div>
+    <div class="knappar">
+      <button class="funk" data-typ="rensa" data-tangent="Escape">C</button>
+      <button class="funk" data-typ="rot" data-tangent="r">√</button>
+      <button class="funk" data-typ="procent" data-tangent="%">%</button>
+      <button class="op" data-typ="op" data-v="/" data-tangent="/">÷</button>
+
+      <button data-typ="tal" data-v="7" data-tangent="7">7</button>
+      <button data-typ="tal" data-v="8" data-tangent="8">8</button>
+      <button data-typ="tal" data-v="9" data-tangent="9">9</button>
+      <button class="op" data-typ="op" data-v="*" data-tangent="*">×</button>
+
+      <button data-typ="tal" data-v="4" data-tangent="4">4</button>
+      <button data-typ="tal" data-v="5" data-tangent="5">5</button>
+      <button data-typ="tal" data-v="6" data-tangent="6">6</button>
+      <button class="op" data-typ="op" data-v="-" data-tangent="-">−</button>
+
+      <button data-typ="tal" data-v="1" data-tangent="1">1</button>
+      <button data-typ="tal" data-v="2" data-tangent="2">2</button>
+      <button data-typ="tal" data-v="3" data-tangent="3">3</button>
+      <button class="op" data-typ="op" data-v="+" data-tangent="+">+</button>
+
+      <button data-typ="tal" data-v="0" data-tangent="0">0</button>
+      <button data-typ="komma" data-tangent=".">,</button>
+      <button class="funk" data-typ="op" data-v="^" data-tangent="^">xʸ</button>
+      <button class="lika" data-typ="lika" data-tangent="Enter">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
